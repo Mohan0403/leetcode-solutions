@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Mohan0403/leetcode-solutions/tree/master/0001-two-sum) |
 | [0074-search-a-2d-matrix](https://github.com/Mohan0403/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0130-surrounded-regions](https://github.com/Mohan0403/leetcode-solutions/tree/master/0130-surrounded-regions) |
+| [0136-single-number](https://github.com/Mohan0403/leetcode-solutions/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Mohan0403/leetcode-solutions/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/Mohan0403/leetcode-solutions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Mohan0403/leetcode-solutions/tree/master/0213-house-robber-ii) |
@@ -158,4 +159,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/Mohan0403/leetcode-solutions/tree/master/0322-coin-change) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/Mohan0403/leetcode-solutions/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
