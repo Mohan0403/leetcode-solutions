@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/Mohan0403/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/Mohan0403/leetcode-solutions/tree/master/0202-happy-number) |
+| [0258-add-digits](https://github.com/Mohan0403/leetcode-solutions/tree/master/0258-add-digits) |
 | [0367-valid-perfect-square](https://github.com/Mohan0403/leetcode-solutions/tree/master/0367-valid-perfect-square) |
 ## Memoization
 |  |
@@ -183,4 +184,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/Mohan0403/leetcode-solutions/tree/master/0202-happy-number) |
+## Simulation
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/Mohan0403/leetcode-solutions/tree/master/0258-add-digits) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/Mohan0403/leetcode-solutions/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
